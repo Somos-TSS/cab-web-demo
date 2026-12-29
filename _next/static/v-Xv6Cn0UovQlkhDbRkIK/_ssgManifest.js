@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[...ruta]","\u002Fel-cab\u002Fnovedades-y-agenda\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
