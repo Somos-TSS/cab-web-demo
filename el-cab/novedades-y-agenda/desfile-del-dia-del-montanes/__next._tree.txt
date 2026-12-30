@@ -1,4 +1,4 @@
-:HL["/cab-web-demo/_next/static/chunks/1ile78tprgoht.css","style"]
+:HL["/cab-web-demo/_next/static/chunks/1hvt4p0xr5bzf.css","style"]
 :HL["/cab-web-demo/_next/static/media/47bc4ee240b788ba-s.p.3nglv5iys3s0a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cab-web-demo/_next/static/media/lato_black-s.p.27g6tnu282oom.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cab-web-demo/_next/static/media/lato_bold-s.p.2l7_qyny6skhd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -11,4 +11,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"desfile-del-dia-del-montanes","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"novedades-y-agenda","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"el-cab","h":64,"c":"$Q2"}]]
-0:{"b":"v-Xv6Cn0UovQlkhDbRkIK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"kYj3Y4IgO_u_uIIKKjjZU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
