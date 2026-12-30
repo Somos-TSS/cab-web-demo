@@ -9,4 +9,4 @@
 :HL["/cab-web-demo/_next/static/chunks/1rcmcza-m2g9v.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"ruta","t":"c","k":"consultas-y-sugerencias","s":["el-cab"]},"h":64,"c":"$Q2"}]]
-0:{"b":"kYj3Y4IgO_u_uIIKKjjZU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"EXD9QtRheVeCwjA0GpJXm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

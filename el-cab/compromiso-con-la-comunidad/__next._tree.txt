@@ -6,9 +6,9 @@
 :HL["/cab-web-demo/_next/static/media/lato_regular-s.p.0bowvn8xnvpug.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cab-web-demo/_next/static/media/lato_semibold-s.p.02t4kic8kvg2z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cab-web-demo/_next/static/media/lato_semibold_italic-s.p.396g7y3tgrnbi.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/cab-web-demo/_next/static/chunks/02i_egd_kwunw.css","style"]
+:HL["/cab-web-demo/_next/static/chunks/2xz_m4tx6f-43.css","style"]
 :HL["/cab-web-demo/_next/static/chunks/1rcmcza-m2g9v.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"compromiso-con-la-comunidad","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"el-cab","h":64,"c":"$Q2"}]]
-0:{"b":"kYj3Y4IgO_u_uIIKKjjZU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"EXD9QtRheVeCwjA0GpJXm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
